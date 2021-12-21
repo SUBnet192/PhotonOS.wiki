@@ -3,6 +3,15 @@
 3. Set Hostname
 
 * Edit _/etc/hosts_
+```
+# Begin /etc/hosts (network card version)
+
+::1         ipv6-localhost ipv6-loopback
+127.0.0.1   localhost.localdomain
+127.0.0.1   localhost
+127.0.0.1   _**<NEWHOSTNAME>**_
+# End /etc/hosts (network card version)
+```
 * Edit _/etc/hostname_
 
 4. Set Timezone (https://www.elasticsky.de/en/2019/10/setting-timezone-in-photon-os/)
