@@ -6,6 +6,10 @@
 * Edit _/etc/hostname_
 
 4. Set Timezone (https://www.elasticsky.de/en/2019/10/setting-timezone-in-photon-os/)
+```
+ln -sf /usr/share/zoneinfo/America/Montreal /etc/localtime
+```
+
 5. Set NTP Server service
 * Edit _/etc/ntp.conf_
 
