@@ -9,7 +9,7 @@
 ::1         ipv6-localhost ipv6-loopback
 127.0.0.1   localhost.localdomain
 127.0.0.1   localhost
-127.0.0.1   **NEW-HOSTNAME**
+127.0.0.1   _NEW-HOSTNAME_
 # End /etc/hosts (network card version)
 ```
 * Edit _/etc/hostname_
