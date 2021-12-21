@@ -13,6 +13,9 @@
 # End /etc/hosts (network card version)
 ```
 * Edit _/etc/hostname_
+```
+NEW-HOSTNAME
+```
 
 4. Set Timezone (https://www.elasticsky.de/en/2019/10/setting-timezone-in-photon-os/)
 ```
