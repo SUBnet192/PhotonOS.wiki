@@ -1,3 +1,8 @@
+The objective is to create a server that hosts a series of simple but useful features for the infrastructure
+* NTP server source for AD, vCenter, ESXi, etc.
+* Backup repository for the ESXi and vCenter configurations
+
+
 1. Deploy OVA PhotonOS 4.0 GA using OVA (https://github.com/vmware/photon/wiki/Downloading-Photon-OS)
 2. Set IP Address, Gateway, DNS (https://www.johnborhek.com/operating-systems/linux/photon-os/setting-static-ip-photon-os/)
 3. Set Hostname
