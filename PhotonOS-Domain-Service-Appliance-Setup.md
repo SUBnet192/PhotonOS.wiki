@@ -43,8 +43,7 @@ server 0.ca.pool.ntp.org
 server 1.ca.pool.ntp.org
 server 2.ca.pool.ntp.org
 ```
-
-Then run the following commands to open the firewall port.
+* Then run the following commands to open the firewall port.
 ```
 iptables -A INPUT -i eth0 -p udp --dport 123 -j ACCEPT
 iptables-save >/etc/systemd/scripts/ip4save
