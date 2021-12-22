@@ -50,3 +50,14 @@ ip6tables-save >/etc/systemd/scripts/ip6save
 systemctl enable ntpd
 systemctl start ntpd
 ```
+
+6. Prepare repository for VCSA backups (https://virtualg.uk/how-to-backup-vcsa-to-photon-os/)
+```
+mkdir /vsphere-backups
+grouped grp-vcsa
+useradd usr-vcsa
+passwd usr-vcsa
+usermod -g grp-vcsa usr-vcsa
+chown root:grp-vcsa /vsphere-backups
+chmod 770 /vsphere-backups
+```
