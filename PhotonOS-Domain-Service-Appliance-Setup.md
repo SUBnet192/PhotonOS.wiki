@@ -1,6 +1,7 @@
 The objective is to create a server that hosts a series of simple but useful features for the infrastructure
 * NTP server source for AD, vCenter, ESXi, etc.
 * Backup repository for the ESXi and vCenter configurations
+* rsyslog server relay for Sentinel (NOT compatible natively)
 
 ***
 
